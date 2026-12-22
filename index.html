@@ -11,7 +11,7 @@
 	<meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)" />
 	<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
 	<link rel="canonical" href="https://rsefer.com/" />
-	<link rel="apple-touch-icon" href="./images/robert_sefer.jpg">
+	<link rel="apple-touch-icon" href="./images/robert_sefer_favicon.png">
 	<link rel="icon" type="image/png" href="./images/robert_sefer_favicon.png">
 
 	<meta property="og:type" content="profile" />
@@ -104,7 +104,6 @@
 
 	body,
 	h1,
-	h2,
 	p,
 	ul {
 		margin: 0;
@@ -151,11 +150,6 @@
 		padding-block: 3.5rem 3rem;
 	}
 
-	.avatar {
-		display: none;
-		max-width: 100%;
-	}
-
 	a,
 	a:visited {
 		color: var(--heading);
@@ -174,7 +168,7 @@
 		outline-offset: 4px;
 	}
 
-	h1, h2 {
+	h1 {
 		color: var(--heading);
 		font-size: clamp(3rem, 8.2vw, 5.25rem);
 		font-weight: 600;
@@ -206,6 +200,12 @@
 		letter-spacing: -0.01em;
 	}
 
+	ul a {
+		display: inline-block;
+		padding-block: 0.375rem;
+		margin-block: -0.375rem;
+	}
+
 	@media all and (min-width: 48rem) {
 
 		:root {
@@ -222,6 +222,18 @@
 
 		ul {
 			margin-top: 2.75rem;
+		}
+
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+
+		*,
+		*::before,
+		*::after {
+			transition-duration: 0.01ms !important;
+			animation-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
 		}
 
 	}
@@ -245,10 +257,10 @@
 <main>
 	<article>
 		<h1>Robert Sefer</h1>
-		<p><span>Software Architect / Fractional CTO / Web Developer</span> <span class="nowrap">@ <a rel="me" href="https://seferdesign.com" title="Sefer Design Company">Sefer Design Company</a>.</span></p>
+		<p><span>Software Architect / Fractional CTO / Web Developer</span> <span class="nowrap">@ <a rel="me" href="https://seferdesign.com">Sefer Design Company</a>.</span></p>
 		<ul class="social-list">
-			<li><a href="mailto:rsefer@gmail.com" title="Email">→ Email</a></li>
-			<li><a rel="me" href="https://github.com/rsefer" title="GitHub">→ GitHub</a></li>
+			<li><a href="mailto:rsefer@gmail.com"><span aria-hidden="true">→</span> Email</a></li>
+			<li><a rel="me" href="https://github.com/rsefer"><span aria-hidden="true">→</span> GitHub</a></li>
 		</ul>
 	</article>
 </main>
