@@ -2,25 +2,70 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8">
-	<title>Chicago Web Developer and Designer Robert Sefer</title>
+	<title>Chicago Software Architect Robert Sefer</title>
 	<meta name="viewport" content="width=device-width,minimum-scale=1.0" />
-	<meta name="description" content="I'm a Chicago-based web developer. I run Sefer Design Company." />
+	<meta name="description" content="I'm a Chicago-based software engineer. I run Sefer Design Company." />
 	<link rel="apple-touch-icon-precomposed" href="./images/robert_sefer.jpg">
 	<link rel="shortcut icon" href="./images/robert_sefer_favicon.png">
 	<style>
 
-	/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:.67em 0}hr{box-sizing:content-box;height:0;overflow:visible}pre{font-family:monospace,monospace;font-size:1em}a{background-color:transparent}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted}b,strong{font-weight:bolder}code,kbd,samp{font-family:monospace,monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}img{border-style:none}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,input{overflow:visible}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText}fieldset{padding:.35em .75em .625em}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal}progress{vertical-align:baseline}textarea{overflow:auto}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}details{display:block}summary{display:list-item}template{display:none}[hidden]{display:none}
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	html {
+		-webkit-text-size-adjust: 100%;
+	}
+
+	body,
+	h1,
+	h2,
+	p,
+	ul {
+		margin: 0;
+	}
+
+	img {
+		display: block;
+		max-width: 100%;
+	}
+
+	:root {
+		--color-off-white: #f4f3ef;
+		--color-grey-100: #c9c8c4;
+		--color-grey-300: #a8a8a4;
+		--color-grey-400: #9a9994;
+		--color-grey-500: #6b6b6b;
+		--color-grey-600: #5a5a58;
+		--color-grey-800: #2b2b2b;
+		--color-grey-900: #141414;
+		--color-black: #111;
+
+		--bg: var(--color-off-white);
+		--text: var(--color-grey-800);
+		--heading: var(--color-black);
+		--muted: var(--color-grey-600);
+		--link-hover: var(--color-grey-500);
+		--gutter: 1.5rem;
+	}
 
 	body {
-		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
-		font-size: 16px;
-		color: #3e3e3e;
-		background: #fff;
+		font-family: system-ui, sans-serif;
+		font-size: 1rem;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+		color: var(--text);
+		background: var(--bg);
+		min-height: 100dvh;
+		display: grid;
+		place-items: center;
 	}
 
 	main {
-		box-sizing: border-box;
-		padding: 2em;
+		width: min(calc(100% - 2 * var(--gutter)), 48rem);
+		padding-block: 3.5rem 3rem;
 	}
 
 	.avatar {
@@ -30,108 +75,82 @@
 
 	a,
 	a:visited {
-		color: #db2b39;
-		transition: all 500ms;
+		color: var(--heading);
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 4px;
+		transition: color 600ms;
 	}
 
 	a:hover {
-		color: #ba2531;
+		color: var(--link-hover);
 	}
 
-	p {
-		margin: 0px 0px 12px;
-		line-height: 1.4;
+	a:focus-visible {
+		outline: 2px solid var(--heading);
+		outline-offset: 4px;
 	}
 
 	h1, h2 {
-		margin: 0px 0px 12px;
-		color: #2e2e2e;
-		font-size: 28px;
+		color: var(--heading);
+		font-size: clamp(3rem, 8.2vw, 5.25rem);
+		font-weight: 600;
+		line-height: 1.02;
+		letter-spacing: -0.035em;
+		text-wrap: balance;
 	}
 
-	article {
-		font-size: 18px;
+	p {
+		margin-top: 1.75rem;
+		max-width: 43.75rem;
+		color: var(--muted);
+		font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+		line-height: 1.5;
+	}
+
+	.nowrap {
+		white-space: nowrap;
 	}
 
 	ul {
-		list-style-type: none;
-		margin: 0px;
-		padding: 0px;
-		text-transform: uppercase;
-		font-size: 0.875em;
-		font-weight: bold;
-		letter-spacing: 0.05em;
+		display: flex;
+		flex-flow: row wrap;
+		gap: 0.5rem 1.5rem;
+		margin-top: 2.5rem;
+		padding: 0;
+		list-style: none;
+		font-size: 1rem;
+		letter-spacing: -0.01em;
 	}
 
-	ul a {
-		text-decoration: none;
-	}
+	@media all and (min-width: 48rem) {
 
-	ul li {
-		display: inline-block;
-		vertical-align: middle;
-		margin: 0px;
-	}
-
-	ul li + li {
-		margin-left: 8px;
-	}
-
-	@media all and (min-width: 600px) {
-
-		main {
-			display: block;
-			margin: 0px auto;
-			padding: 1em;
-			width: 500px;
-		}
-
-		h1, h2 {
-			font-size: 48px;
-		}
-
-		article {
-			font-size: 28px;
-		}
-
-	}
-
-	@media all and (min-width: 750px) {
-
-		main {
-			width: 700px;
-		}
-
-	}
-
-	@media all and (min-width: 750px) and (min-height: 500px) {
-
-		body {
-			position: relative;
-			height: 100vh;
-			height: calc(var(--vh, 1vh) * 100);
+		:root {
+			--gutter: 3rem;
 		}
 
 		main {
-			position: absolute;
-			top: 50%;
-			left: 50%;
-			-webkit-transform: translate(-50%, -50%);
-			-ms-transform: translate(-50%, -50%);
-			transform: translate(-50%, -50%);
+			padding-block: 6rem 5rem;
+		}
+
+		p {
+			margin-top: 2.25rem;
+		}
+
+		ul {
+			margin-top: 2.75rem;
 		}
 
 	}
 
 	@media (prefers-color-scheme: dark) {
 
-		body {
-			color: #d3d3d3;
-			background: #1b1b1b;
-		}
-
-		h1, h2 {
-			color: #e0e0e0;
+		:root {
+			--bg: var(--color-grey-900);
+			--text: var(--color-grey-100);
+			--muted: var(--color-grey-300);
+			--heading: var(--color-off-white);
+			--link-hover: var(--color-grey-400);
 		}
 
 	}
@@ -143,24 +162,13 @@
 <main itemscope itemtype="http://schema.org/Person">
 	<article>
 		<h1 itemprop="name">Robert Sefer</h1>
-		<p><span itemprop="jobTitle">Software Architect / Fractional CTO / Web Developer</span> @ <a itemprop="affiliation" href="https://seferdesign.com" title="Sefer Design Company">Sefer Design Company</a>.</p>
+		<p><span itemprop="jobTitle">Software Architect / Fractional CTO / Web Developer</span> <span class="nowrap">@ <a itemprop="affiliation" href="https://seferdesign.com" title="Sefer Design Company">Sefer Design Company</a>.</span></p>
 		<ul class="social-list">
 			<li><a rel="nofollow" href="mailto:rsefer@gmail.com" title="Email" target="_blank">→ Email</a></li>
 			<li><a rel="nofollow" href="https://github.com/rsefer" title="GitHub">→ GitHub</a></li>
 		</ul>
 	</article>
 </main>
-
-<script>
-function setVH() {
-	var vh = window.innerHeight * 0.01;
-	document.documentElement.style.setProperty('--vh', vh + 'px');
-}
-setVH();
-window.addEventListener('resize', function() {
-	setVH();
-});
-</script>
 
 </body>
 </html>
